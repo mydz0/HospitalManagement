@@ -19,6 +19,9 @@ public class Nurse {
 	@Column(name = "name", nullable = false)
 	private String name;
 
+	@Column(name = "profile_image", length = 500)
+	private String profileImage;
+
 	public Nurse() {
 	}
 
@@ -44,5 +47,13 @@ public class Nurse {
 
 	public void setName(String name) {
 		this.name = name;
+	}
+
+	public String getProfileImage() {
+		return profileImage;
+	}
+
+	public void setProfileImage(String profileImage) {
+		this.profileImage = profileImage;
 	}
 }
